@@ -1,0 +1,6 @@
+@SimpleAuth_HostAddress = http://localhost:5211
+
+GET {{SimpleAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
